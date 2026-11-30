@@ -1,0 +1,16 @@
+{
+  "town": "Crown Town",
+  "accessory": "crown",
+  "heroShirt": "#a9d6a4",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "choices": ["WEAR IT", "HIDE IT"],
+  "lines": [
+    {"shot": "town", "text": "In this town, everyone is born with a crown."},
+    {"shot": "hero", "text": "Everyone except me."},
+    {"shot": "dog", "text": "Even the dog has one."},
+    {"shot": "folks", "text": "And they never let me forget it."},
+    {"shot": "boss", "text": "The mayor has three."},
+    {"shot": "glow", "text": "Then one night, a crown fell from the sky."},
+    {"shot": "choice", "text": "A, wear it. Or B, hide it?"}
+  ]
+}
